@@ -1,3 +1,3 @@
-### halberd:ini &lt;issuer&gt; &lt;css&gt;
-
-### halberd:totp &lt;id&gt;
+# halberd:ini &lt;issuer&gt; &lt;css&gt;
+## Auth.views
+## halberd:totp &lt;id&gt;
