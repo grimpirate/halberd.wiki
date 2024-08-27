@@ -22,4 +22,4 @@ $actions['register'] = '\GrimPirate\Halberd\Authentication\Actions\TOTPActivator
 $actions['login'] = '\GrimPirate\Halberd\Authentication\Actions\TOTPActivator';
 ```
 # halberd:totp &lt;id&gt;
-**OVERWRITES** a user's current _totp_2fa_ authentication identity with a new secret. There may be instances related to security where a user needs to regenerate the One-Time Password secret. The _run_ method could also be used within the framework to provide an administrative function to users where they could execute this feature themselves.
+**OVERWRITES** a user's current _totp_2fa_ authentication identity with a new secret. There may be instances (related to security) where a user needs to regenerate the One-Time Password secret. The _run_ method could also be used within the framework to provide an administrative function to users where they could execute this feature themselves.
