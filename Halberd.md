@@ -1,4 +1,4 @@
-# Description
+# Introduction
 A TOTP (Time-Based One-Time Password) Two-Factor Authentication Module for [codeigniter4/shield](https://github.com/codeigniter4/shield).
 
 * Generates a scannable QR Code that contains an _otpauth:_ url compatible with Google Authenticator App ([Android](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en_US)/[iOS](https://apps.apple.com/us/app/google-authenticator/id388497605)) for account registration/activation
