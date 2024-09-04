@@ -16,6 +16,10 @@ Halberd
 ```
 css/totp.css
 ```
+## TOTP.secretKeyLength
+```
+16
+```
 ## Auth.views
 ```
 $views['action_totp'] = '\GrimPirate\Halberd\Views\totp_show';
