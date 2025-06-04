@@ -8,19 +8,19 @@ A TOTP (Time-Based One-Time Password) Two-Factor Authentication Module for [code
 
 As stipulated [here](https://github.com/google/google-authenticator/wiki/Key-Uri-Format), the Google Authenticator implementation ignores: [Algorithm](https://github.com/google/google-authenticator/wiki/Key-Uri-Format#algorithm), [Digits](https://github.com/google/google-authenticator/wiki/Key-Uri-Format#digits), and [Period](https://github.com/google/google-authenticator/wiki/Key-Uri-Format#period) parameters of the _otpauth:_ url.
 # Config Values
-## TOTP.issuer
+## Config\TOTP.issuer
 ```
 'Halberd'
 ```
-## TOTP.stylesheet
+## Config\TOTP.stylesheet
 ```
 'css/totp.css'
 ```
-## TOTP.secretKeyLength
+## Config\TOTP.secretKeyLength
 ```
 16
 ```
-## TOTP.view
+## Config\TOTP.view
 ```
 '\GrimPirate\Halberd\Views\totp_show'
 ```
