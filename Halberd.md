@@ -10,11 +10,11 @@ As stipulated [here](https://github.com/google/google-authenticator/wiki/Key-Uri
 # Config Values
 ## TOTP.issuer
 ```
-Halberd
+'Halberd'
 ```
 ## TOTP.stylesheet
 ```
-css/totp.css
+'css/totp.css'
 ```
 ## TOTP.secretKeyLength
 ```
