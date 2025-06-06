@@ -8,23 +8,24 @@ A TOTP (Time-Based One-Time Password) Two-Factor Authentication Module for [code
 
 As stipulated [here](https://github.com/google/google-authenticator/wiki/Key-Uri-Format), the Google Authenticator implementation ignores: [Algorithm](https://github.com/google/google-authenticator/wiki/Key-Uri-Format#algorithm), [Digits](https://github.com/google/google-authenticator/wiki/Key-Uri-Format#digits), and [Period](https://github.com/google/google-authenticator/wiki/Key-Uri-Format#period) parameters of the _otpauth:_ url.
 # Config Values
-## Config\TOTP.issuer
+## TOTP.issuer
 ```
 'Halberd'
 ```
-## Config\TOTP.stylesheet
+## TOTP.stylesheet
 ```
 'css/totp.css'
 ```
-## Config\TOTP.secretKeyLength
+## TOTP.secretKeyLength
 ```
 16
 ```
-## Config\TOTP.view
-```
-'\GrimPirate\Halberd\Views\totp_show'
-```
 # Spark Commands
+## halberd:ini
+**INITIALIZES** the configuration parameters for Halberd. This is provided as a convenience so the user doesn't have to edit multiple files or write extra code. Does the following:
+1. Copies TOTP.php into app/Config
+2. Copies totp.css into public/css
+3. Modifies app/Config/Auth.php with Halberd configuration parameters
 ## halberd:totp &lt;id&gt;
 **OVERWRITES** a user's current _totp_2fa_ authentication identity with a new secret. There may be instances (related to security) where a user needs to regenerate the One-Time Password secret. The user's account will be deactivated so that on subsequent login they can rescan the new QR Code into their authenticator app.
 # Services
