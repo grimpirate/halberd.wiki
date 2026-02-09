@@ -25,7 +25,7 @@ As stipulated [here](https://github.com/google/google-authenticator/wiki/Key-Uri
 service('halberd')->generateSecretKey(); // Returns a string with the 32 byte secret key
 service('halberd')->verifyKeyNewer($secretKey, $sixDigitCode, $unixTimestamp); // Tests a 6-digit code against the verification period
 service('halberd')->svg($path); // Returns an QR Code in SVG format from the totp_2fa identity
-service('halberd')->qrcode($issuer, $username, $secretKey); // Returns the SVG path data for an otpauth: URL QR Code
+service('halberd')->qrcode($username, $secretKey); // Returns the SVG path data for an otpauth: URL QR Code
 service('halberd')->regenerateIdentity($userId); // Regenerates a specific user's totp_2fa identity
 ```
 # Supported Locales
