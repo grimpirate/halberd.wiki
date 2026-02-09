@@ -17,9 +17,6 @@ As stipulated [here](https://github.com/google/google-authenticator/wiki/Key-Uri
 32
 ```
 # Spark Commands
-## halberd:ini
-**INITIALIZES** the configuration parameters for Halberd. This is provided as a convenience so the user doesn't have to edit multiple files or write extra code. Does the following:
-1. Copies Registrar.php into app/Config
 ## halberd:totp &lt;id&gt;
 **OVERWRITES** a user's current _totp_2fa_ authentication identity with a new secret. There may be instances (related to security) where a user needs to regenerate the One-Time Password secret. The user's account will be deactivated so that on subsequent login they can rescan the new QR Code into their authenticator app.
 # Services
